@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-09 18:12:09.205568",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "counter_name",
+  "counter_number",
+  "is_active",
+  "current_token",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "counter_name",
+   "fieldtype": "Data",
+   "label": "Counter Name"
+  },
+  {
+   "fieldname": "counter_number",
+   "fieldtype": "Int",
+   "label": "Counter Number"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "current_token",
+   "fieldtype": "Link",
+   "label": "Current Token ",
+   "options": "Queue Token"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Idle\nBusy\nOffline",
+   "default":"Idle"
+  },
+  {
+ "fieldname":"last_completed_token",
+ "fieldtype":"Link",
+ "options":"Queue Token",
+ "label":"Last Completed Token"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-10 14:22:43.001391",
+ "modified_by": "craft@gmail.com",
+ "module": "qms",
+ "name": "Counter",
+ "owner": "craft@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

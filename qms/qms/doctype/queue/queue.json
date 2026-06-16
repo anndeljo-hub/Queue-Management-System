@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-09 16:59:48.961107",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "hospital_name",
+  "total_counters",
+  "token_prefix",
+  "current_token_number"
+ ],
+ "fields": [
+  {
+   "fieldname": "hospital_name",
+   "fieldtype": "Data",
+   "label": "Hospital Name"
+  },
+  {
+   "fieldname": "total_counters",
+   "fieldtype": "Int",
+   "label": "Total Counters"
+  },
+  {
+   "fieldname": "token_prefix",
+   "fieldtype": "Data",
+   "label": "Token Prefix"
+  },
+  {
+   "fieldname": "current_token_number",
+   "fieldtype": "Int",
+   "label": "Current Token Number "
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-06-10 14:17:34.634395",
+ "modified_by": "craft@gmail.com",
+ "module": "qms",
+ "name": "Queue",
+ "owner": "craft@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
