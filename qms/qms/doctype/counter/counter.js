@@ -9,6 +9,28 @@
 frappe.ui.form.on("Counter", {
 
     refresh(frm) {
+        frappe.call({
+            method: "qms.qms.api.queue_service.get_waiting_count",
+
+            callback(r) {
+
+                let count = r.message || 0;
+
+                if (count > 0) {
+
+                    frm.dashboard.set_headline(
+                        `🔴 ${count} patient(s) waiting in queue`
+                    );
+
+                } else {
+
+                    frm.dashboard.set_headline(
+                        `🟢 No patients waiting`
+                    );
+
+                }
+            }
+        });
 
         frm.add_custom_button(
             "Call Next",
