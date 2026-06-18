@@ -14,7 +14,9 @@
   "created_time",
   "counter_assigned",
   "registration_completed",
-  "naming_series"
+  "naming_series",
+  "called_time",
+  "completed_time"
  ],
  "fields": [
   {
@@ -38,27 +40,27 @@
    "label": "Phone Number"
   },
   {
+   "default": "Waiting",
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Waiting\nCalled\nIn Progress\nCompleted\nCancelled",
-   "default":"Waiting"
+   "options": "Waiting\nCalled\nIn Progress\nCompleted\nCancelled"
   },
   {
+   "default": "Now",
    "fieldname": "created_time",
    "fieldtype": "Datetime",
-   "label": "Created Time",
-   "default":"Now"
+   "label": "Created Time"
   },
   {
-    "fieldname":"called_time",
-    "fieldtype":"Datetime",
-    "label":"Called Time"
+   "fieldname": "called_time",
+   "fieldtype": "Datetime",
+   "label": "Called Time"
   },
   {
- "fieldname":"completed_time",
- "fieldtype":"Datetime",
- "label":"Completed Time"
+   "fieldname": "completed_time",
+   "fieldtype": "Datetime",
+   "label": "Completed Time"
   },
   {
    "fieldname": "counter_assigned",
@@ -77,14 +79,14 @@
    "fieldtype": "Select",
    "hidden": 1,
    "label": "Naming Series",
-   "options": "T-"
+   "options": "OP-"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-10 15:43:33.260149",
- "modified_by": "craft@gmail.com",
+ "modified": "2026-06-17 18:04:33.377072",
+ "modified_by": "Administrator",
  "module": "qms",
  "name": "Queue Token",
  "naming_rule": "By \"Naming Series\" field",

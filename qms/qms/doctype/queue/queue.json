@@ -8,7 +8,8 @@
   "hospital_name",
   "total_counters",
   "token_prefix",
-  "current_token_number"
+  "current_token_number",
+  "last_reset_date"
  ],
  "fields": [
   {
@@ -30,14 +31,19 @@
    "fieldname": "current_token_number",
    "fieldtype": "Int",
    "label": "Current Token Number "
+  },
+  {
+   "fieldname": "last_reset_date",
+   "fieldtype": "Date",
+   "label": "Last Reset Date"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-06-10 14:17:34.634395",
- "modified_by": "craft@gmail.com",
+ "modified": "2026-06-18 11:47:43.123275",
+ "modified_by": "Administrator",
  "module": "qms",
  "name": "Queue",
  "owner": "craft@gmail.com",
