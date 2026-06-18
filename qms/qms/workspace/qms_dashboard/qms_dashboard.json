@@ -1,0 +1,84 @@
+{
+ "app": "qms",
+ "charts": [],
+ "content": "[{\"id\":\"pvdiSfolAn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Welcome to the QMS workspace</span>\",\"col\":12}},{\"id\":\"HPz1wWY-9e\",\"type\":\"paragraph\",\"data\":{\"text\":\"Click on \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t to edit\",\"col\":12}},{\"id\":\"1pgYRUPzhG\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Queue Token\",\"col\":5}},{\"id\":\"Bib5g5IMII\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Counter\",\"col\":5}},{\"id\":\"_xFK8krwwM\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Waiting Patients\",\"col\":4}},{\"id\":\"_HCePhBGFD\",\"type\":\"card\",\"data\":{\"card_name\":\"Counter  DIsplay\",\"col\":4}},{\"id\":\"9fyW1NkbYr\",\"type\":\"card\",\"data\":{\"card_name\":\"hospital token queue\",\"col\":4}}]",
+ "creation": "2026-06-18 10:17:02.629077",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "QMS Dashboard",
+ "link_type": "DocType",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Counter  DIsplay",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Counter Display",
+   "link_count": 0,
+   "link_to": "queue-display",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "hospital token queue",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hospital queue",
+   "link_count": 0,
+   "link_to": "Queue",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-18 12:03:16.884824",
+ "modified_by": "Administrator",
+ "module": "qms",
+ "name": "QMS Dashboard",
+ "number_cards": [
+  {
+   "label": "Waiting Patients",
+   "number_card_name": "Waiting Patients"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Queue Token",
+   "label": "Queue Token",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Counter",
+   "label": "Counter",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [],
+ "title": "QMS Dashboard",
+ "type": "Workspace"
+}
