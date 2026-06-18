@@ -65,3 +65,13 @@ def complete_registration(counter_name):
     counter.save()
 
     return call_next(counter.name)
+
+@frappe.whitelist()
+def get_waiting_count():
+
+    return frappe.db.count(
+        "Queue Token",
+        {
+            "status": "Waiting"
+        }
+    )
